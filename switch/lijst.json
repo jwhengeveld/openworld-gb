@@ -1,0 +1,23 @@
+{
+  "formaat": 1,
+  "id": "land-gb",
+  "versie": "1.0.1",
+  "doet": {
+    "rijdt": "links",
+    "kenteken": [
+      242,
+      194,
+      28
+    ],
+    "politie": [
+      244,
+      245,
+      246
+    ],
+    "streep": [
+      11,
+      63,
+      160
+    ]
+  }
+}

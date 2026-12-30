@@ -5,7 +5,7 @@ Links rijden, Britse borden in mijlen, wit kenteken voor en geel achter, en hulp
 
 [![Gebruik dit land](knop.svg)](https://jwhengeveld.github.io/openworld-engine/spel/?pakket=jwhengeveld/openworld-gb)
 
-Versie 1.0.0, 2 kB. Gemaakt door jwhengeveld voor de [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
+Versie 1.0.1, 2 kB. Gemaakt door jwhengeveld voor de [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
 
 ## Spelen
 
@@ -50,7 +50,7 @@ Zie ook `LICENSE`. Kaartgegevens houden de licentie van hun bron.
 
 Drive on the left, British signs in miles, white plates in front and yellow at the back, and chequered emergency vehicles.
 
-Version 1.0.0, 2 kB. Made by jwhengeveld for the [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
+Version 1.0.1, 2 kB. Made by jwhengeveld for the [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
 
 ### Playing
 
