@@ -5,13 +5,13 @@
   "id": "land-gb",
   "naam": "Verenigd Koninkrijk",
   "regio": "GB",
-  "beschrijving": "Links rijden, Britse borden in mijlen, wit kenteken voor en geel achter, en hulpdiensten met een dambordpatroon.",
+  "beschrijving": "Links rijden, Britse TSRGD-borden in mijlen, wit voor / geel achter kentekens, dambord-hulpdiensten, baksteen-/leien gevels, Motorways en Britse treinkleuren.",
   "beschrijvingen": {
-    "en": "Drive on the left, British signs in miles, white plates in front and yellow at the back, and chequered emergency vehicles."
+    "en": "Drive on the left, British TSRGD signs in miles, white-front/yellow-rear plates, chequered emergency vehicles, brick/slate facades, motorway style and rail liveries."
   },
-  "versie": "1.0.1",
-  "engineMin": "2.6.0",
-  "engineMax": "2.6.2",
+  "versie": "1.1.0",
+  "engineMin": "2.9.0",
+  "engineMax": "2.9.0",
   "maker": {
     "naam": "jwhengeveld"
   },
@@ -22,7 +22,7 @@
     "beelden": "zie LICENSE"
   },
   "bronvermelding": [
-    "Borden, strepen en kentekens: zelf getekend"
+    "Borden, strepen, gevelpalet en kentekens: zelf getekend / openbaar"
   ],
   "code": {
     "ingang": [
@@ -30,9 +30,18 @@
     ]
   },
   "extra": {},
-  "aantalBestanden": 1,
-  "totaalBytes": 2352,
+  "aantalBestanden": 10,
+  "totaalBytes": 4029,
   "bestanden": [
-    { "pad": "land.js", "grootte": 2352, "hash": "de39d99dc08b78c15a81b4b6549781cbf13d5405fd5191eee5e434d14cd29f94" }
+    { "pad": "ambulance.js", "grootte": 129, "hash": "5e94b336b4c7b0c7b54794bc936dd8062da33f67694611d82b32a18ca0e512fa" },
+    { "pad": "automix.js", "grootte": 261, "hash": "2c37dd3df83285461406d46d7277c5ff5141a4d717e425f9eba4a1dd66461631" },
+    { "pad": "borden.js", "grootte": 1295, "hash": "7d12ca518fea4729dfe74b90293c163ef69fc7e6c4039fdcb6f7539f2df13fb2" },
+    { "pad": "gevels.js", "grootte": 338, "hash": "1f52c38604d70e02d17413e2e24d29d1fa102d91f79a87f6db7ccf01705cdf6c" },
+    { "pad": "kenteken.js", "grootte": 107, "hash": "2ebcc740cccc91df0ac5deec2c50b20551ca2ac25e647511069a5a77bb2de6d0" },
+    { "pad": "land.js", "grootte": 807, "hash": "32b7e3cd7251b514d6b1f7dc640580a17d1978bd053d9f1c4808d2946e71e8ac" },
+    { "pad": "modellen.js", "grootte": 273, "hash": "d045e0a7fda0d55f99642f8379fbd0266e26a39309650e5eedddb51453da7c48" },
+    { "pad": "politie.js", "grootte": 131, "hash": "2f56c386713edec53b442f72750bfb3d5eb0daa8fa7538948c952d2dad3102af" },
+    { "pad": "snelwegen.js", "grootte": 303, "hash": "1d441083d6579d084d81a319f97e3b92e66b5c8ac7d5819304bc40a2e6849405" },
+    { "pad": "treinen.js", "grootte": 385, "hash": "5e2a7d5de5db9f5ca5e7383193a31a3e4e6a701b5111bd5003e6084e12348c3c" }
   ]
 }

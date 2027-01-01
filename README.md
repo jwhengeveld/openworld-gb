@@ -1,11 +1,11 @@
 <!-- gemaakt met uitgeven; haal deze regel weg als je het zelf wilt bijhouden -->
 # Verenigd Koninkrijk
 
-Links rijden, Britse borden in mijlen, wit kenteken voor en geel achter, en hulpdiensten met een dambordpatroon.
+Links rijden, Britse TSRGD-borden in mijlen, wit voor / geel achter kentekens, dambord-hulpdiensten, baksteen-/leien gevels, Motorways en Britse treinkleuren.
 
 [![Gebruik dit land](knop.svg)](https://jwhengeveld.github.io/openworld-engine/spel/?pakket=jwhengeveld/openworld-gb)
 
-Versie 1.0.1, 2 kB. Gemaakt door jwhengeveld voor de [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
+Versie 1.1.0, 4 kB. Gemaakt door jwhengeveld voor de [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
 
 ## Spelen
 
@@ -21,7 +21,7 @@ In `pack.json` staat van elk bestand de grootte en een controlegetal (SHA-256). 
 
 Staat er in `pack.json` een hoger nummer bij `versie`, dan biedt het spel de nieuwe versie aan wie dit pakket al heeft. Alleen de bestanden die veranderd zijn worden opnieuw opgehaald.
 
-`engineMin` (hier 2.6.0) is de laagste versie van de engine waarmee dit werkt. Een ouder spel weigert het pakket en zegt waarom.
+`engineMin` (hier 2.9.0) is de laagste versie van de engine waarmee dit werkt. Een ouder spel weigert het pakket en zegt waarom.
 
 Iedereen kan dit pakket toevoegen door in het spel `jwhengeveld/openworld-gb` in te vullen. In de lijst van goedgekeurde steden en spellen, die het spel zelf laat zien, komt het pas als de maker van de engine het in `aanbod.json` van de engine zet.
 
@@ -36,7 +36,7 @@ Meer hierover: [het formaat van een pakket](https://github.com/jwhengeveld/openw
 
 ## Bronnen en licentie
 
-- Borden, strepen en kentekens: zelf getekend
+- Borden, strepen, gevelpalet en kentekens: zelf getekend / openbaar
 
 - gegevens: zie bronvermelding
 - code: zie LICENSE
@@ -48,9 +48,9 @@ Zie ook `LICENSE`. Kaartgegevens houden de licentie van hun bron.
 
 ## English
 
-Drive on the left, British signs in miles, white plates in front and yellow at the back, and chequered emergency vehicles.
+Drive on the left, British TSRGD signs in miles, white-front/yellow-rear plates, chequered emergency vehicles, brick/slate facades, motorway style and rail liveries.
 
-Version 1.0.1, 2 kB. Made by jwhengeveld for the [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
+Version 1.1.0, 4 kB. Made by jwhengeveld for the [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
 
 ### Playing
 
